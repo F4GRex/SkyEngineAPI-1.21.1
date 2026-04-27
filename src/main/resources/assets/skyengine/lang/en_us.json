@@ -1,0 +1,13 @@
+{
+  "itemGroup.skyengine": "Example Mod Tab",
+  "block.skyengine.example_block": "Example Block",
+  "item.skyengine.example_item": "Example Item",
+
+  "skyengine.configuration.title": "Sky Engine Configs",
+  "skyengine.configuration.section.skyengine.common.toml": "Sky Engine Configs",
+  "skyengine.configuration.section.skyengine.common.toml.title": "Sky Engine Configs",
+  "skyengine.configuration.items": "Item List",
+  "skyengine.configuration.logDirtBlock": "Log Dirt Block",
+  "skyengine.configuration.magicNumberIntroduction": "Magic Number Text",
+  "skyengine.configuration.magicNumber": "Magic Number"
+}

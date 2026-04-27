@@ -1,0 +1,32 @@
+# Tells NeoForge which mod loader to use
+modLoader = "javafml"
+loaderVersion = "[2,)"
+license = "MIT"
+
+[[mods]]
+modId = "skyengine"
+version = "1.0.0"
+displayName = "Sky Engine"
+logoFile = "skyengine.png"
+description = '''
+        Sky Engine — A next-generation voxel physics API for Minecraft 1.21.1.
+        Featuring rigid body dynamics, sublevel architecture,
+        multithreaded simulation, and advanced GJK collision detection.
+        Built to surpass the limits of existing physics engines.
+    '''
+
+# Sky Engine needs NeoForge itself to be installed
+[[dependencies.skyengine]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+# And of course, Minecraft itself
+[[dependencies.skyengine]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
